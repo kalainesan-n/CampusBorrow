@@ -6,7 +6,7 @@ CampusBorrow is a campus-focused peer-to-peer board for temporarily sharing thin
 
 **Live demo:** https://campus-borrow-three.vercel.app/
 **GitHub:** https://github.com/kalainesan-n/CampusBorrow
-**Demo video:** https://drive.google.com/drive/folders/1kv9ZqR_Ggz4g-bDryl835tU_ZL472k-p?usp=sharing
+**Demo video:** https://drive.google.com/file/d/1pOwvLD7JlZ6_VTkRxST64JBcZG4BGia9/view?usp=sharing
 
 ## The idea
 
